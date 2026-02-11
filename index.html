@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Trang Web Cá Nhân | Trịnh Thị Như Ánh</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!--
+        Họ và tên: Trịnh Thị Như Ánh
+        Lớp: 12D5
+        Trường: THPT Nguyễn Khuyến
+        Bài tập: Thiết kế trang web cá nhân
+        Môn: Tin học
+    -->
+    <style>
+        body {
+            margin: 0;
+            font-family: "Segoe UI", Arial, sans-serif;
+            background-color: #f0f8ff;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(135deg, #9ad0ec, #b5e0f5);
+            text-align: center;
+            padding: 50px 20px;
+            color: #03396c;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.6rem;
+        }
+
+        header p {
+            font-size: 1.1rem;
+        }
+
+        nav {
+            background-color: #6fb1d8;
+            text-align: center;
+            padding: 10px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        section {
+            max-width: 900px;
+            margin: auto;
+            padding: 35px 20px;
+        }
+
+        h2 {
+            color: #045a8d;
+            text-align: center;
+        }
+
+        .card {
+            background-color: white;
+            border-radius: 15px;
+            padding: 20px;
+            margin-top: 20px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        ul {
+            list-style-type: "💙 ";
+            padding-left: 25px;
+        }
+
+        footer {
+            background-color: #6fb1d8;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 10px;
+            margin-top: 8px;
+            margin-bottom: 12px;
+            border-radius: 8px;
+            border: 1px solid #bcdff5;
+        }
+
+        button {
+            background-color: #4fa3d1;
+            color: white;
+            border: none;
+            padding: 10px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 1rem;
+        }
+
+        button:hover {
+            background-color: #3b8fc2;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>🌊 Trịnh Thị Như Ánh 🌊</h1>
+        <p>Học sinh chăm ngoan – Yêu học tập</p>
+    </header>
+
+    <!-- MENU -->
+    <nav>
+        <a href="#gioithieu">Giới thiệu</a>
+        <a href="#monhoc">Môn học yêu thích</a>
+        <a href="#sothich">Sở thích</a>
+        <a href="#lienhe">Liên hệ</a>
+    </nav>
+
+    <!-- GIỚI THIỆU -->
+    <section id="gioithieu">
+        <h2>💙 Giới thiệu bản thân</h2>
+        <div class="card">
+            <p>
+                Xin chào! Mình tên là <strong>Trịnh Thị Như Ánh</strong>, hiện đang là học sinh.
+                Mình luôn cố gắng học tập tốt, lễ phép với thầy cô và hòa đồng với bạn bè.
+            </p>
+        </div>
+    </section>
+
+    <!-- MÔN HỌC YÊU THÍCH -->
+    <section id="monhoc">
+        <h2>📘 Môn học yêu thích</h2>
+        <div class="card">
+            <ul>
+                <li><strong>Tin học:</strong> Học cách sử dụng máy tính và tạo trang web.</li>
+                <li><strong>Toán:</strong> Giúp rèn luyện tư duy logic.</li>
+                <li><strong>Ngữ văn:</strong> Giúp diễn đạt và viết văn tốt hơn.</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- SỞ THÍCH -->
+    <section id="sothich">
+        <h2>🎧 Sở thích</h2>
+        <div class="card">
+            <ul>
+                <li>Nghe nhạc</li>
+                <li>Đọc sách</li>
+                <li>Học bài và làm bài tập</li>
+                <li>Tìm hiểu máy tính</li>
+                <li>Xem phim hoạt hình</li>
+           
+                <button onclick="hello()">Bấm vào đây nekkkk</button>
+            </ul>
+        </div>
+    </section>
+
+    <!-- LIÊN HỆ -->
+    <section id="lienhe">
+        <h2>📩 Liên hệ</h2>
+        <div class="card">
+            <form onsubmit="guiThongTin(event)">
+                <label>Họ và tên:</label>
+                <input type="text" required>
+
+                <label>Email:</label>
+                <input type="email" required>
+
+                <label>Lời nhắn:</label>
+                <textarea rows="4"></textarea>
+
+                <button type="submit">Gửi</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Trịnh Thị Như Ánh 💙</p>
+    </footer>
+
+    <script>
+        function hello() {
+          alert("Xin chào! Cảm ơn thầy cô đã ghé thăm website của EM")
+        }
+    </script>
+
+</body>
+</html>
